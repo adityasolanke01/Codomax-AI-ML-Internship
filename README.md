@@ -1,44 +1,30 @@
-# Student Grade Calculator — Python Mini Project
+# Codomax Module 05 – AI Study Assistant
 
-**Internship:** AI & ML Intern, Codomax Digital Solutions  
-**Module:** 02 — Python Mini Project
+A beginner-friendly AI-powered study assistant built with Python, Google Colab, and the Gemini API.
 
-## Overview
-This beginner-friendly command-line program asks for a student's name and marks in Mathematics, Science, and English. It calculates the total, average, grade, and result status.
+## Features
+- Ask study questions in plain English.
+- Request simple explanations of difficult topics.
+- Generate short revision notes and practice questions.
+- Keeps the API key in Google Colab Secrets rather than in source code.
 
-## Python concepts demonstrated
-- Variables and data types
-- Lists
-- `for` and `while` loops
-- Conditional statements
-- Functions
-- User input and output
-- Input validation with `try` and `except`
+## Run in Google Colab
+1. Upload/open `AI_Study_Assistant.ipynb` in Google Colab.
+2. In Google AI Studio, create a Gemini API key.
+3. In Colab, open **Secrets** (key icon), add a secret named `GEMINI_API_KEY`, paste the key as its value, and enable notebook access.
+4. Run the notebook cells from top to bottom.
+5. Type a question when prompted.
 
-## Requirements
-Python 3.x. No external packages are needed.
+## Important security note
+Never commit your API key to GitHub, paste it into notebook code, or share it in screenshots. If a key is exposed, revoke it in Google AI Studio and create a replacement.
 
-## Run the program
-```bash
-python student_grade_calculator.py
-```
-If needed, use `python3` instead of `python`.
+## Technology
+- Python
+- Google Gen AI Python SDK (`google-genai`)
+- Gemini API
+- Google Colab
 
-## Grade scale
-| Average | Grade |
-|---|---|
-| 90–100 | A+ |
-| 80–89.99 | A |
-| 70–79.99 | B |
-| 60–69.99 | C |
-| 50–59.99 | D |
-| Below 50 | F |
-
-## Example
-Marks: 85, 90, 80  
-Total: 255/300  
-Average: 85.00%  
-Grade: A
-
-## Note
-This is a learning project. It calculates results from the three marks entered during each run; it does not save student records.
+## Example prompts
+- Explain machine learning in simple words with an example.
+- Give me five revision questions about Python loops.
+- Summarize supervised and unsupervised learning.
